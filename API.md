@@ -10,14 +10,19 @@ Beacon always listens; it shows the address to use under **App → Companion**, 
   or 409 (the command needs this machine to be the network master).
 - There is no password: anyone on the same network can send these commands.
 
-## Companion setup (Generic HTTP module)
+## Companion: the Beacon module (recommended)
 
-1. In Companion, add the connection **Generic: HTTP Requests**, with Base URL
-   `http://<beacon-machine-ip>:47251`.
-2. On a button, add the action **GET** (or POST) with the URL of one of the commands below, such as
-   `/api/cue/next` or `/api/slave/ppt%202%20backup/toggle`.
+Download `rewindav-beacon-<version>.tgz` from the newest release, then in Companion (4.x):
+**Modules → Import module package** and pick that file. Add a connection **RewindAV: Beacon** with
+the IP address of the Beacon machine (`127.0.0.1` on the same computer). It brings actions (cue,
+slave on/off, all slaves, output, click sound), button feedback (slave on, slave offline, output
+open, sound on), variables and ready-made presets, including one toggle button per slave.
 
-A dedicated Beacon module for Companion (with button feedback) can be built on `/api/state`.
+## Companion: Generic HTTP
+
+Without the module: add the connection **Generic: HTTP Requests** with Base URL
+`http://<beacon-machine-ip>:47251`, and on a button the action **GET** with one of the paths below,
+such as `/api/cue/next` or `/api/slave/ppt%202%20backup/toggle`. This has no button feedback.
 
 ## Commands
 
