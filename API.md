@@ -59,5 +59,9 @@ A slave is found by its id or by its name (not case sensitive). Put `%20` for a 
 }
 ```
 
+QLab slaves (Control: Go, QLab running) also have `cue` (the number of the cue their next GO fires),
+`cueName`, `main` (the QLab machine the others follow) and `offCue` (not on the main's cue, or another
+cue list).
+
 `role` is `off`, `master` or `slave`. `control` is what the slave drives right now: `powerpoint`,
 `keynote`, `keys` or `go` (empty while it is offline).
