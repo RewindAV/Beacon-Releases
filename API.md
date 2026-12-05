@@ -50,6 +50,8 @@ A slave is found by its id or by its name (not case sensitive). Put `%20` for a 
   "version": "2.2.0",
   "name": "Host",
   "role": "master",
+  "cue": "12",
+  "cueName": "12 Troy",
   "output": false,
   "presenting": false,
   "sound": true,
@@ -58,6 +60,9 @@ A slave is found by its id or by its name (not case sensitive). Put `%20` for a 
   ]
 }
 ```
+
+On a master that runs QLab itself, `cue` and `cueName` are the cue its next GO fires (null without
+QLab there).
 
 QLab slaves (Control: Go, QLab running) also have `cue` (the number of the cue their next GO fires),
 `cueName`, `main` (the QLab machine the others follow) and `offCue` (not on the main's cue, or another
