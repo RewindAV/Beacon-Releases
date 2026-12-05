@@ -31,6 +31,7 @@ such as `/api/cue/next` or `/api/slave/ppt%202%20backup/toggle`. This has no but
 | `/api/state` | Everything below in one answer (see the example) |
 | `/api/cue/next` | Cue forward, exactly like a clicker press (also passed on to the slaves) |
 | `/api/cue/prev` | Cue back |
+| `/api/cue/go` | GO, like the key learned as GO key (QLab slaves fire; next/back then only select) |
 | `/api/output/open` · `/close` · `/toggle` | The fullscreen output on this machine |
 | `/api/sound/on` · `/off` · `/toggle` | The click sound |
 | `/api/slaves` | The list of slaves (master only) |
